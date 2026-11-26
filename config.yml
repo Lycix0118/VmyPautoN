@@ -1,15 +1,15 @@
 proxies:
 - name: 自动节点-1
   type: http
-  server: 482fd2ef-tp31c0-tp3f1s-m6k3.nue1.huaweirelay.com
+  server: d02c61cb-tp8lc0-tp92ef-m7mq.hel1.huaweirelay.com
   port: 443
   tls: true
-  sni: 482fd2ef-tp31c0-tp3f1s-m6k3.nue1.huaweirelay.com
+  sni: d02c61cb-tp8lc0-tp92ef-m7mq.hel1.huaweirelay.com
   skip-cert-verify: false
 - name: 自动节点-2
   type: http
-  server: 30fcf4c9-tp31c0-tp3f1s-m6k3.hel1.huaweirelay.com
+  server: e46e6b8a-tp8lc0-tp92ef-m7mq.nue1.huaweirelay.com
   port: 443
   tls: true
-  sni: 30fcf4c9-tp31c0-tp3f1s-m6k3.hel1.huaweirelay.com
+  sni: e46e6b8a-tp8lc0-tp92ef-m7mq.nue1.huaweirelay.com
   skip-cert-verify: false
