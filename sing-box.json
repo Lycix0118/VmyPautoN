@@ -29,22 +29,22 @@
     {
       "type": "http",
       "tag": "自动节点-1",
-      "server": "d02c61cb-tp8lc0-tp92ef-m7mq.hel1.huaweirelay.com",
+      "server": "73d8b32e-tpe5c0-tpeiop-m8j2.hel1.huaweirelay.com",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "d02c61cb-tp8lc0-tp92ef-m7mq.hel1.huaweirelay.com",
+        "server_name": "73d8b32e-tpe5c0-tpeiop-m8j2.hel1.huaweirelay.com",
         "insecure": false
       }
     },
     {
       "type": "http",
       "tag": "自动节点-2",
-      "server": "e46e6b8a-tp8lc0-tp92ef-m7mq.nue1.huaweirelay.com",
+      "server": "e7b0f43d-tpe5c0-tpeiop-m8j2.nue1.huaweirelay.com",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "e46e6b8a-tp8lc0-tp92ef-m7mq.nue1.huaweirelay.com",
+        "server_name": "e7b0f43d-tpe5c0-tpeiop-m8j2.nue1.huaweirelay.com",
         "insecure": false
       }
     }
